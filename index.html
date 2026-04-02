@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport Gym Los Chiles | Tu Mejor Versión</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="logo-text">Sport<span class="highlight">Gym</span></span>
+            </div>
+            <nav class="nav-links">
+                <a href="#hero">Inicio</a>
+                <a href="#historia">Nuestra Historia</a>
+                <a href="#productos">Tienda</a>
+                <a href="#inscripcion" class="btn btn-outline">Inscribirse</a>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">ENTRENA EN <br><span class="highlight"> SPORT GYM LOS CHILES</span></h1>
+            <p class="hero-subtitle">Forja tu disciplina. Supera tus límites. Únete a la comunidad más fuerte.</p>
+            <div class="hero-buttons">
+                <a href="#inscripcion" class="btn btn-primary">Empieza Hoy</a>
+                <a href="#productos" class="btn btn-secondary">Ver Productos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nuestra Historia -->
+    <section id="historia" class="section history-section">
+        <div class="container history-container">
+            <div class="history-image-wrapper">
+                <img src="./assets/gym-interior.png" alt="Interior del Gimnasio" class="history-img" loading="lazy">
+                <div class="experience-badge">
+                    <span class="years">10+</span>
+                    <span class="text-badge">Años de<br>Experiencia</span>
+                </div>
+            </div>
+            <div class="history-content">
+                <h2 class="section-title">Nuestra <span class="highlight">Historia</span></h2>
+                <p>Nacido de la pasión por el culturismo y el bienestar integral, <strong>Sport Gym Los Chiles</strong>
+                    abrió sus puertas con un objetivo claro: ofrecer a nuestra comunidad un espacio de alto nivel para
+                    transformar cuerpos y mentes.</p>
+                <p>Comenzamos con un pequeño local, poco a poco invertimos en el mejor equipo y, sobre todo, en formar
+                    un ambiente de motivación pura. Hoy somos referentes en la zona, ayudando a cientos de personas a
+                    alcanzar su mejor versión diaria.</p>
+                <ul class="features-list">
+                    <li>✓ Equipamiento de última generación</li>
+                    <li>✓ Entrenadores certificados</li>
+                    <li>✓ Ambiente motivacional</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tienda de Productos -->
+    <section id="productos" class="section bg-darker">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Nuestra <span class="highlight">Tienda</span></h2>
+                <p class="section-desc">Suplementación premium disponible directamente en nuestro gimnasio para
+                    maximizar tus resultados.</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Producto 1 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="./assets/product-protein.png" alt="Proteína Whey" loading="lazy">
+                        <span class="product-tag">Más vendido</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Whey Protein Isolate</h3>
+                        <p>25g de proteína pura por servicio. Absorción ultra rápida.</p>
+                        <div class="price">₡35,000</div>
+                        <button class="btn btn-primary w-100">Adquirir en local</button>
+                    </div>
+                </div>
+                <!-- Producto 2 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="./assets/product-protein.png" alt="Pre-entreno" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Extreme Pre-Workout</h3>
+                        <p>Energía explosiva y bombeo máximo. Sabor explosión cítrica.</p>
+                        <div class="price">₡22,000</div>
+                        <button class="btn btn-primary w-100">Adquirir en local</button>
+                    </div>
+                </div>
+                <!-- Producto 3 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="./assets/product-protein.png" alt="Creatina" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Creatina Monohidratada</h3>
+                        <p>100% Pura. Mejora tu fuerza y resistencia muscular al instante.</p>
+                        <div class="price">₡18,500</div>
+                        <button class="btn btn-primary w-100">Adquirir en local</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Inscripción -->
+    <section id="inscripcion" class="section enrollment-section">
+        <div class="container enrollment-container">
+            <div class="enrollment-form-card">
+                <h2 class="section-title text-center">Únete a la <span class="highlight">Comunidad</span></h2>
+                <p class="text-center mb-2">Llena tus datos y un asesor se comunicará contigo de inmediato.</p>
+
+                <form id="enrollmentForm" class="custom-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan">
+                        </div>
+                        <div class="form-group">
+                            <label for="apellidos">Apellidos</label>
+                            <input type="text" id="apellidos" name="apellidos" required placeholder="Ej. Pérez">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefono">Número de Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" required placeholder="Ej. 8888 8888">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo">Correo Electrónico</label>
+                        <input type="email" id="correo" name="correo" required placeholder="ejemplo@correo.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="direccion">¿Dónde vives?</label>
+                        <textarea id="direccion" name="direccion" rows="3" required
+                            placeholder="Detalle su dirección..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit w-100">Enviar Solicitud</button>
+                </form>
+            </div>
+
+            <!-- Personas Inscritas -->
+            <div class="enrolled-people-card mt-4">
+                <h3 class="text-center mb-2" style="font-size: 1.5rem;">Últimos Nuevos Miembros</h3>
+                <div class="enrolled-list" id="enrolledList">
+                    <!-- Lista de inscritos se insertará aquí -->
+                    <div class="enrolled-item placeholder-item">
+                        <div class="avatar">💪</div>
+                        <div class="info">
+                            <h4>Aún no hay inscritos hoy</h4>
+                            <p>¡Sé el primero en unirte a la familia!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación -->
+    <section id="ubicacion" class="section location-section bg-darker">
+        <div class="container">
+            <div class="location-wrapper">
+                <div class="location-info">
+                    <h2 class="section-title">Nuestra <span class="highlight">Ubicación</span></h2>
+                    <p>Ven a conocernos. Contamos con amplio parqueo y seguridad.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="icon">📍</div>
+                            <div>
+                                <h4>Dirección</h4>
+                                <p>Centro de Los Chiles, 100m norte del parque central.</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon">🕒</div>
+                            <div>
+                                <h4>Horario</h4>
+                                <p>Lunes a Viernes: 5:00 AM - 10:00 PM<br>Sábados: 6:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon">📞</div>
+                            <div>
+                                <h4>Contacto</h4>
+                                <p>+506 8888-8888</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <!-- Mapa simulado interactivo con estilo oscuro -->
+                    <div class="map-placeholder">
+                        <div class="map-marker">
+                            <div class="pulse"></div>
+                            <span>Sport Gym</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <div class="logo-footer">Sport<span class="highlight">Gym</span> Los Chiles</div>
+            <p>&copy; 2026 Todos los derechos reservados. Diseñado para aplastar tus metas.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
